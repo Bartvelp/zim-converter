@@ -1,3 +1,5 @@
+
+
 # ZIM-converter
 
 This Python project converts ZIM files (Kiwix format) to optimized SQLite databases for the WikiReader plugin in KOReader. 
@@ -57,7 +59,7 @@ python3 zim_converter.py --zim-file ./ifixit.zim --output-db ./ifixit.db --debug
 
 **Options:**
 - `--include-images`: Include original images (significantly increases size)
-- `--compress-images`: EXTREME e-ink optimization - 16-level grayscale, dithered, max 600x400, <15KB per image (requires ImageMagick)
+- `--compress-images`: EXTREME e-ink optimization - 16-level grayscale, dithered, max 600x400, <15KB per image (requires ImageMagick, implies `--include-images`)
 - `--debug`: Enable detailed debug logging to file and console (for troubleshooting)
 
 **Install ImageMagick for image compression:**
